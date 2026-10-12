@@ -5,6 +5,7 @@
 - [Architecture](Architecture)
 - [Configuration](Configuration)
 - [Deployment](Deployment)
+- [Docker Hub publishing](DOCKER_HUB_PUBLISHING)
 
 **Features**
 - [Upstreams](Upstreams)
