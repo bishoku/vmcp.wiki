@@ -39,6 +39,6 @@ failover in between.
 - [Resources and prompts](MCP_CATALOGS) and [negotiated client features](MCP_CLIENT_FEATURES)
 - [Audit durability](AUDIT_DURABILITY) and [SIEM/retention operations](AUDIT_OPERATIONS)
 - [Observability](OBSERVABILITY), [security operations](SECURITY_OPERATIONS) and [production deployment](PRODUCTION_DEPLOYMENT)
-- [Dedicated tenants and stdio workers](TENANT_AND_STDIO_OPERATIONS)
+- [Dedicated tenant operations](TENANT_OPERATIONS)
 - [Manual testing stack](https://github.com/bishoku/vmcp/blob/main/benchmark/README.md)
 - [Production roadmap](https://github.com/bishoku/vmcp/blob/main/README.md#roadmap-to-production-readiness)

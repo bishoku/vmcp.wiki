@@ -114,7 +114,7 @@ idempotency. Caller cancellation and IdP failures do not trip upstream breakers.
 See [observability](OBSERVABILITY) for pool/tracing constraints and OTel variables,
 [security operations](SECURITY_OPERATIONS) for rotation/identity containment,
 [audit operations](AUDIT_OPERATIONS) for export/retention roles, and
-[tenant/stdio operations](TENANT_AND_STDIO_OPERATIONS) for router/worker variables.
+[tenant operations](TENANT_OPERATIONS) for router variables.
 The [manual stack](https://github.com/bishoku/vmcp/blob/main/benchmark/README.md) supplies an explicit local configuration.
 
 ## Independent audit exporter processes
