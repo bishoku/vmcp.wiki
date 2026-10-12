@@ -30,6 +30,7 @@
 
 - [MCP protocol contract](MCP_PROTOCOL_CONTRACT) and [bidirectional SSE delivery](MCP_DELIVERY)
 - [Resources and prompts](MCP_CATALOGS) and [negotiated client features](MCP_CLIENT_FEATURES)
+- [Independent HTTP, Kafka and RabbitMQ audit exporters](AUDIT_EXPORTERS)
 - [Audit durability](AUDIT_DURABILITY) and [SIEM/retention operations](AUDIT_OPERATIONS)
 - [Observability](OBSERVABILITY), [security operations](SECURITY_OPERATIONS) and [production deployment](PRODUCTION_DEPLOYMENT)
 - [Dedicated tenants and stdio workers](TENANT_AND_STDIO_OPERATIONS)
