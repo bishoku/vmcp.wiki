@@ -1,44 +1,67 @@
-# vMCP
+# vMCP documentation
 
-vMCP is an open-source gateway for the [Model Context Protocol](https://modelcontextprotocol.io). You register
-**upstream** MCP servers once and curate their tools, resources, templates and prompts into **virtual servers**: one endpoint per agent or team that
-exposes only the selected capabilities, with authentication, PII masking, auditing, tool policies, rate limits and
-failover in between.
+vMCP lets you register HTTP MCP servers and expose selected tools, resources and
+prompts through virtual servers. Agents connect to one endpoint with their own
+credentials; upstream credentials remain in the gateway.
+
+New to vMCP? Follow [Getting started](Getting-Started) for a local demo from
+installation to authenticated discovery. Already have a running instance? Use
+[Guided setup](Connections-and-Setup) to register upstreams and connect clients.
+Choose [Installation options](Deployment) for Docker, Kubernetes or published releases.
+
+vMCP is Beta / development. The supported MCP revision is 2025-06-18. Review
+[known limitations](FAQ#known-limitations) and the [production guide](PRODUCTION_DEPLOYMENT)
+before production use.
 
 ## Start here
 
-- [Getting started](Getting-Started): run it in five minutes
-- [Architecture](Architecture): control plane, data plane, PostgreSQL
-- [Configuration reference](Configuration): every environment variable
-- [Deployment](Deployment): production notes, scaling out
+- [Getting started](Getting-Started)
+- [Guided setup and client connections](Connections-and-Setup)
+- [Installation options](Deployment)
+- [Kubernetes quickstart](HELM_QUICKSTART)
+- [Install a published release](Release-Installation)
 
-## Concepts and features
+## Use vMCP
 
-- [Upstreams](Upstreams), [Upstream TLS](Upstream-TLS), and [Upstream OAuth](Upstream-OAuth)
-- [Virtual servers](Virtual-Servers): selecting, renaming and re-describing tools
-- [Tool policies](Tool-Policies): allow / deny / read-only
-- [Agent keys and authentication](Agent-Keys-and-Authentication) and [OAuth for agents](OAuth-for-Agents)
+- [Upstreams](Upstreams)
+- [Virtual servers](Virtual-Servers)
+- [Resources and prompts](MCP_CATALOGS)
+- [Agent keys and authentication](Agent-Keys-and-Authentication)
+- [OAuth for agents](OAuth-for-Agents)
 - [SSO and roles](SSO-and-RBAC)
+- [Tool policies](Tool-Policies)
 - [PII masking](PII-Masking)
-- [Audit log](Audit-Log)
-- [Resilience and high availability](Resilience-and-HA)
 - [Rate limits](Rate-Limits)
+- [Audit log](Audit-Log)
+- [FAQ and troubleshooting](FAQ)
+
+## Deploy and operate
+
+- [Production deployment](PRODUCTION_DEPLOYMENT)
+- [Security](Security)
+- [Network security](MCP_NETWORK_SECURITY)
+- [Upstream TLS](Upstream-TLS)
+- [Upstream OAuth](Upstream-OAuth)
+- [Resilience and high availability](Resilience-and-HA)
+- [Observability](OBSERVABILITY)
+- [Audit operations](AUDIT_OPERATIONS)
+- [Audit exporters](AUDIT_EXPORTERS)
+- [Security operations](SECURITY_OPERATIONS)
+- [Dedicated tenant operations](TENANT_OPERATIONS)
 
 ## Reference
 
+- [Architecture](Architecture)
+- [Configuration](Configuration)
 - [REST API and GitOps](REST-API)
-- [Security](Security)
-- [Development](Development)
-- [FAQ and troubleshooting](FAQ)
+- [MCP protocol compatibility](MCP_PROTOCOL_CONTRACT)
+- [SSE delivery and replay](MCP_DELIVERY)
+- [Negotiated client features](MCP_CLIENT_FEATURES)
+- [Authorization consistency](AUTHORIZATION_CONSISTENCY)
+- [Audit durability](AUDIT_DURABILITY)
 
-> The source of truth for the API is [`api/openapi.yaml`](https://github.com/bishoku/vmcp/blob/main/api/openapi.yaml).
+## Contribute
 
-## Protocol and operations
-
-- [MCP protocol contract](MCP_PROTOCOL_CONTRACT) and [bidirectional SSE delivery](MCP_DELIVERY)
-- [Resources and prompts](MCP_CATALOGS) and [negotiated client features](MCP_CLIENT_FEATURES)
-- [Audit durability](AUDIT_DURABILITY) and [SIEM/retention operations](AUDIT_OPERATIONS)
-- [Observability](OBSERVABILITY), [security operations](SECURITY_OPERATIONS) and [production deployment](PRODUCTION_DEPLOYMENT)
-- [Dedicated tenant operations](TENANT_OPERATIONS)
-- [Manual testing stack](https://github.com/bishoku/vmcp/blob/main/benchmark/README.md)
-- [Production roadmap](https://github.com/bishoku/vmcp/blob/main/README.md#roadmap-to-production-readiness)
+For source builds, tests, CI and publishing, see the repository's
+[Contributing guide](https://github.com/bishoku/vmcp/blob/main/CONTRIBUTING.md) and [maintainer documentation](https://github.com/bishoku/vmcp/blob/main/maintainer/README.md).
+The API contract is [OpenAPI](https://github.com/bishoku/vmcp/blob/main/api/openapi.yaml).
