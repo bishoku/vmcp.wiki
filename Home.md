@@ -40,6 +40,8 @@ before production use.
 
 - [Production deployment](PRODUCTION_DEPLOYMENT)
 - [Omni installation without Helm](Omni-MCP-Installation)
+- [Omni embedding models](Omni-MCP-Embedding)
+- [Omni reranking and calibration](Omni-MCP-Reranking)
 - [Security](Security)
 - [Network security](MCP_NETWORK_SECURITY)
 - [Upstream TLS](Upstream-TLS)
