@@ -46,3 +46,5 @@
 - [Negotiated client features](MCP_CLIENT_FEATURES)
 - [Authorization consistency](AUTHORIZATION_CONSISTENCY)
 - [Audit durability](AUDIT_DURABILITY)
+
+- [Teams and projects](Teams-and-Projects)
