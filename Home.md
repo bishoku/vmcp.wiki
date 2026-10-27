@@ -25,6 +25,7 @@ before production use.
 
 - [Upstreams](Upstreams)
 - [Virtual servers](Virtual-Servers)
+- [Omni MCP](Omni-MCP)
 - [Resources and prompts](MCP_CATALOGS)
 - [Agent keys and authentication](Agent-Keys-and-Authentication)
 - [OAuth for agents](OAuth-for-Agents)
@@ -38,6 +39,7 @@ before production use.
 ## Deploy and operate
 
 - [Production deployment](PRODUCTION_DEPLOYMENT)
+- [Omni installation without Helm](Omni-MCP-Installation)
 - [Security](Security)
 - [Network security](MCP_NETWORK_SECURITY)
 - [Upstream TLS](Upstream-TLS)
