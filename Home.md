@@ -34,6 +34,7 @@ before production use.
 - [PII masking](PII-Masking)
 - [Rate limits](Rate-Limits)
 - [Audit log](Audit-Log)
+- [Conversation audit correlation](Audit-Conversation-Correlation)
 - [FAQ and troubleshooting](FAQ)
 
 ## Deploy and operate
