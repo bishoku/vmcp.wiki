@@ -6,6 +6,7 @@
 | Run core services with your own HTTP upstream | Local Docker installation below |
 | Try Kubernetes with bundled dependencies | [Kubernetes quickstart](HELM_QUICKSTART) |
 | Install a versioned packaged chart and images | [Release installation](Release-Installation) |
+| Integrate with OpenShift AI MCP Gateway | [OpenShift AI integration](OpenShift-AI-Integration) |
 | Operate a production environment | [Production deployment](PRODUCTION_DEPLOYMENT) |
 
 ## Local Docker installation

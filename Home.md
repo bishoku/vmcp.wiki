@@ -40,6 +40,7 @@ before production use.
 ## Deploy and operate
 
 - [Production deployment](PRODUCTION_DEPLOYMENT)
+- [OpenShift AI and MCP Gateway integration](OpenShift-AI-Integration)
 - [Omni installation without Helm](Omni-MCP-Installation)
 - [Omni embedding models](Omni-MCP-Embedding)
 - [Omni reranking and calibration](Omni-MCP-Reranking)
