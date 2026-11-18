@@ -6,6 +6,7 @@
 - [Guided setup and client connections](Connections-and-Setup)
 - [Installation options](Deployment)
 - [Kubernetes quickstart](HELM_QUICKSTART)
+- [Kustomize and Argo CD](Kustomize-Installation)
 - [Install a published release](Release-Installation)
 
 ## Use vMCP

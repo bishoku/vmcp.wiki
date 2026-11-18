@@ -9,6 +9,8 @@ use [Kubernetes quickstart](HELM_QUICKSTART). For production, prepare infrastruc
 and configuration using [Production deployment](PRODUCTION_DEPLOYMENT) and the
 [Helm chart guide](https://github.com/bishoku/vmcp/blob/main/deploy/helm/vmcp/README.md).
 
+For release bundles supporting kubectl or GitOps, see [Kustomize and Argo CD installation](Kustomize-Installation).
+
 ## Download a version
 
 Choose a version from [GitHub Releases](https://github.com/bishoku/vmcp/releases).
