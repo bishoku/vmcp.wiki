@@ -1,1 +1,1 @@
-vMCP is licensed under [Apache-2.0](https://github.com/bishoku/vmcp/blob/main/LICENSE). This wiki is generated from the `docs/` folder of the repository: send documentation fixes as pull requests, not wiki edits.
+[Documentation home](Home) · [Troubleshooting](FAQ) · [Apache 2.0](https://github.com/bishoku/vmcp/blob/main/LICENSE) · Edit the [source pages](https://github.com/bishoku/vmcp/tree/main/docs) through a repository pull request. The wiki follows `main`.

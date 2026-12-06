@@ -1,73 +1,96 @@
 # vMCP documentation
 
-vMCP lets you register HTTP MCP servers and expose selected tools, resources and
-prompts through virtual servers. Agents connect to one endpoint with their own
-credentials; upstream credentials remain in the gateway.
+Start with the task you want to complete. A virtual server is the endpoint an
+agent connects to. An upstream supplies capabilities you can publish there.
 
-New to vMCP? Follow [Getting started](Getting-Started) for a local demo from
-installation to authenticated discovery. Already have a running instance? Use
-[Guided setup](Connections-and-Setup) to register upstreams and connect clients.
-Choose [Installation options](Deployment) for Docker, Kubernetes or published releases.
+> **Version boundary** — These pages describe the v3 source tree. Use a fresh
+> PostgreSQL database. For v2, open the matching [release tag](https://github.com/bishoku/vmcp/tags)
+> and read its `docs/` directory. See [cutover and recovery](Deployment#v3-installation-boundary).
 
-vMCP is Beta / development. The supported MCP revision is 2025-06-18. Review
-[known limitations](FAQ#known-limitations) and the [production guide](PRODUCTION_DEPLOYMENT)
-before production use.
+| If you are… | Follow this path |
+|---|---|
+| Trying vMCP | [Run the demo](Getting-Started) → [connect a client](Connections-and-Setup) |
+| Publishing an API | [Map one REST operation](REST-Operations) or [combine several](Composite-REST) → [select tools](Virtual-Servers) |
+| Granting access | [Set ownership](Teams-and-Projects) → [grant agent access](Agent-Keys-and-Authentication) → [test policies](Tool-Policies) |
+| Operating a gateway | [Install](Deployment) → [choose audit guarantees](AUDIT_DURABILITY) → [monitor](OBSERVABILITY) |
+| Debugging a call | [Find its operation](Audit-Log) → [check readiness and permissions](FAQ) |
+
 
 ## Start here
 
-- [Getting started](Getting-Started)
-- [Guided setup and client connections](Connections-and-Setup)
-- [Installation options](Deployment)
-- [Kubernetes quickstart](HELM_QUICKSTART)
-- [Install a published release](Release-Installation)
+- [First tool and client](Getting-Started)
+- [Connect a client](Connections-and-Setup)
+- [Architecture](Architecture)
+- [Troubleshooting](FAQ)
 
-## Use vMCP
+## Publish tools and content
 
-- [Upstreams](Upstreams)
-- [Virtual servers](Virtual-Servers)
-- [Omni MCP](Omni-MCP)
+- [Choose an upstream](Upstreams)
+- [Map a REST operation](REST-Operations)
+- [Mock a REST provider](Mock-Upstreams)
+- [Combine REST calls](Composite-REST)
+- [Compose a virtual server](Virtual-Servers)
 - [Resources and prompts](MCP_CATALOGS)
-- [Agent keys and authentication](Agent-Keys-and-Authentication)
-- [OAuth for agents](OAuth-for-Agents)
-- [SSO and roles](SSO-and-RBAC)
+- [Search across servers](Omni-MCP)
+
+## Manage access
+
+- [Agent keys](Agent-Keys-and-Authentication)
+- [Agent OAuth](OAuth-for-Agents)
+- [Console SSO and roles](SSO-and-RBAC)
+- [Teams and approvals](Teams-and-Projects)
 - [Tool policies](Tool-Policies)
-- [PII masking](PII-Masking)
+- [Invocation security](Invocation-Security)
+- [Approval service adapters](Invocation-Service-Adapters)
 - [Rate limits](Rate-Limits)
-- [Audit log](Audit-Log)
-- [Conversation audit correlation](Audit-Conversation-Correlation)
-- [FAQ and troubleshooting](FAQ)
+- [PII masking](PII-Masking)
 
-## Deploy and operate
+## Investigate and retain evidence
 
-- [Production deployment](PRODUCTION_DEPLOYMENT)
-- [OpenShift AI and MCP Gateway integration](OpenShift-AI-Integration)
-- [Omni installation without Helm](Omni-MCP-Installation)
-- [Omni embedding models](Omni-MCP-Embedding)
-- [Omni reranking and calibration](Omni-MCP-Reranking)
+- [Read an audit trace](Audit-Log)
+- [Correlate conversations](Audit-Conversation-Correlation)
+- [Choose audit durability](AUDIT_DURABILITY)
+- [Operate the journal](AUDIT_OPERATIONS)
+- [Export events](AUDIT_EXPORTERS)
+- [Metrics and traces](OBSERVABILITY)
+
+## Install and scale
+
+- [Installation options](Deployment)
+- [Release packages](Release-Installation)
+- [Kubernetes sandbox](HELM_QUICKSTART)
+- [Kustomize and Argo CD](Kustomize-Installation)
+- [Production checklist](PRODUCTION_DEPLOYMENT)
+- [Availability and recovery](Resilience-and-HA)
+- [WASM pools and rollout](composite-embedded)
+- [Dedicated tenants](TENANT_OPERATIONS)
+
+## Secure connections
+
 - [Security](Security)
-- [Network security](MCP_NETWORK_SECURITY)
-- [Upstream TLS](Upstream-TLS)
-- [Upstream OAuth](Upstream-OAuth)
-- [Resilience and high availability](Resilience-and-HA)
-- [Observability](OBSERVABILITY)
-- [Audit operations](AUDIT_OPERATIONS)
-- [Audit exporters](AUDIT_EXPORTERS)
-- [Security operations](SECURITY_OPERATIONS)
-- [Dedicated tenant operations](TENANT_OPERATIONS)
+- [Network boundaries](MCP_NETWORK_SECURITY)
+- [Provider TLS and mTLS](Upstream-TLS)
+- [Provider OAuth](Upstream-OAuth)
+- [Keys and security operations](SECURITY_OPERATIONS)
+- [Revocation and freshness](AUTHORIZATION_CONSISTENCY)
+
+## Integrate discovery
+
+- [Deploy Omni](Omni-MCP-Installation)
+- [Embedding models](Omni-MCP-Embedding)
+- [Reranking](Omni-MCP-Reranking)
+- [OpenShift AI](OpenShift-AI-Integration)
 
 ## Reference
 
-- [Architecture](Architecture)
-- [Configuration](Configuration)
-- [REST API and GitOps](REST-API)
-- [MCP protocol compatibility](MCP_PROTOCOL_CONTRACT)
-- [SSE delivery and replay](MCP_DELIVERY)
-- [Negotiated client features](MCP_CLIENT_FEATURES)
-- [Authorization consistency](AUTHORIZATION_CONSISTENCY)
-- [Audit durability](AUDIT_DURABILITY)
+- [Configuration reference](Configuration)
+- [Management API and GitOps](REST-API)
+- [Protocol versions](MCP_PROTOCOL_CONTRACT)
+- [Streams and replay](MCP_DELIVERY)
+- [Client features](MCP_CLIENT_FEATURES)
+- [Control-plane SQL](CONTROL_PLANE_SQL)
 
-## Contribute
+## Source and contributions
 
-For source builds, tests, CI and publishing, see the repository's
-[Contributing guide](https://github.com/bishoku/vmcp/blob/main/CONTRIBUTING.md) and [maintainer documentation](https://github.com/bishoku/vmcp/blob/main/maintainer/README.md).
-The API contract is [OpenAPI](https://github.com/bishoku/vmcp/blob/main/api/openapi.yaml).
+See the [OpenAPI contract](https://github.com/bishoku/vmcp/blob/main/api/openapi.yaml), [contributing guide](https://github.com/bishoku/vmcp/blob/main/CONTRIBUTING.md)
+and [maintainer guides](https://github.com/bishoku/vmcp/blob/main/maintainer/README.md).
