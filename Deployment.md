@@ -13,6 +13,7 @@
 | Install a versioned packaged chart and images | [Release installation](Release-Installation) |
 | Integrate with OpenShift AI MCP Gateway | [OpenShift AI integration](OpenShift-AI-Integration) |
 | Operate a production environment | [Production deployment](PRODUCTION_DEPLOYMENT) |
+| Trust corporate certificates for outbound TLS | [Managed certificates](Managed-Certificates) |
 
 ## Local Docker installation
 

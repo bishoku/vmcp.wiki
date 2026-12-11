@@ -44,6 +44,7 @@
 - [Release packages](Release-Installation)
 - [Kubernetes sandbox](HELM_QUICKSTART)
 - [Kustomize and Argo CD](Kustomize-Installation)
+- [Managed certificates for outbound TLS](Managed-Certificates)
 - [Production checklist](PRODUCTION_DEPLOYMENT)
 - [Availability and recovery](Resilience-and-HA)
 - [WASM pools and rollout](composite-embedded)
