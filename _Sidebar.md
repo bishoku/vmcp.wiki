@@ -13,6 +13,7 @@
 - [Map a REST operation](REST-Operations)
 - [Mock a REST provider](Mock-Upstreams)
 - [Combine REST calls](Composite-REST)
+- [Build a Composite REST plugin](Composite-REST-Developer-Guide)
 - [Compose a virtual server](Virtual-Servers)
 - [Resources and prompts](MCP_CATALOGS)
 - [Search across servers](Omni-MCP)
